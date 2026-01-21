@@ -318,13 +318,9 @@ footer .footer-container {
 
     #resume .resume-container{
         margin-top: 60px;
+        padding: 0px 40px;
     }
-    .resume-card{
-        margin-right: 10px;
-    }
-    #resume {
-        margin: 0 auto;
-    }
+   
     #about .about-container{
         padding: 60px;
     }
@@ -356,5 +352,9 @@ footer .footer-container {
 .footer-container form input[type="text"], .footer-container form textarea {
     width: 100%;
    
+}
+footer,#banner,#skillls{
+    padding-left: 40px;
+    padding-right: 40px;
 }
 }
