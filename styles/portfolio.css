@@ -322,6 +322,9 @@ footer .footer-container {
     .resume-card{
         margin-right: 10px;
     }
+    #resume {
+        margin: 0 auto;
+    }
     #about .about-container{
         padding: 60px;
     }
